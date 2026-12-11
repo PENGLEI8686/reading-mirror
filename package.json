@@ -1,6 +1,6 @@
 {
   "name": "reading-mirror",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Stress-test your personal plan with articles, threads, excerpts, or books. Verifies real constraints, allows Skip verdicts, and renders a standalone HTML mirror sheet + 3:4 share card.",
   "license": "MIT",
   "bin": {

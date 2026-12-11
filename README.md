@@ -51,7 +51,7 @@ git clone https://github.com/PENGLEI8686/reading-mirror.git ~/.agents/skills/rea
 
 #### 方式 3：Release zip
 
-在 GitHub Releases 页面下载 `reading-mirror-v1.1.0.zip`，解压至你的 Agent Skill 目录（如 `~/.agents/skills/reading-mirror`）后重启或刷新 Skills。
+在 GitHub Releases 页面下载 `reading-mirror-v1.1.1.zip`，解压至你的 Agent Skill 目录（如 `~/.agents/skills/reading-mirror`）后重启或刷新 Skills。
 
 ### 使用方式
 
@@ -121,7 +121,7 @@ git clone https://github.com/PENGLEI8686/reading-mirror.git ~/.agents/skills/rea
 
 #### Option 3: Release zip
 
-Download `reading-mirror-v1.1.0.zip` from GitHub Releases, extract into your skills directory (e.g., `~/.agents/skills/reading-mirror`), and restart or reload your Agent skills.
+Download `reading-mirror-v1.1.1.zip` from GitHub Releases, extract into your skills directory (e.g., `~/.agents/skills/reading-mirror`), and restart or reload your Agent skills.
 
 ### Example Prompts
 

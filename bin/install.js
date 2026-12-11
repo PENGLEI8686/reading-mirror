@@ -51,7 +51,9 @@ function parseArgs(argv) {
 
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
-    if (arg === "-h" || arg === "--help") {
+    if (arg === "--") {
+      continue;
+    } else if (arg === "-h" || arg === "--help") {
       printHelp();
       process.exit(0);
     } else if (arg === "--force" || arg === "-f") {
