@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reading Mirror / 书文照镜"
+  short_description: "用好书好文校准个人规划：先核原文对齐现状，筛掉不合身前提、定去留（可直接跳过），出14天行动卡或3/5/10年画面，附单页HTML照镜单与3:4截图卡"
+  default_prompt: "使用 $reading-mirror，结合我的真实处境校准这篇文章/书籍对个人规划的影响。"
